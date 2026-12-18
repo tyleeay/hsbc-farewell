@@ -3,7 +3,7 @@
 'use strict';
 var XS = window.XS;
 XS.cardText = { listHead: 'Open the card', listNote: 'two offices, one team', docTitle: 'Thank you, team' };
-XS.manifest = [{ id: 'guangzhou', rank: 2, title: 'Guangzhou', made: 'Our colleagues across the border', era: 'The Guangzhou meeting room · December 2026', blurb: 'Benson, Charles, Jennifer, Jane, Rachel and Shirley around the meeting table, on a call with Hong Kong. Tap anyone to read their note.' }, { id: 'office', rank: 1, title: 'Our floor', made: 'CIB Data & Analytics', era: 'HSBC Centre, Hong Kong · December 2026',
+XS.manifest = [{ id: 'guangzhou', rank: 2, hidden: true, title: 'Guangzhou', made: 'Our colleagues across the border', era: 'The Guangzhou meeting room · December 2026', blurb: 'Benson, Charles, Jennifer, Jane, Rachel and Shirley around the meeting table, on a call with Hong Kong. Tap anyone to read their note.' }, { id: 'office', rank: 1, title: 'Our floor', made: 'CIB Data & Analytics', era: 'HSBC Tower 1, Olympics, Hong Kong · December 2026',
   blurb: 'The whole floor cut open: the window, the benches, the snack corner, the ramp down to the pantry and the second room through the glass. Tap a teammate to read their note.' }];
 XS.ui.init();
 
