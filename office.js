@@ -403,7 +403,21 @@ var DEF = {
         slab(g, X0 + 0.1, X1 - 0.1, Ym - 0.012, Ym + 0.012, 0.745, 1.05, '#d5dfe0', XS.col.alpha('#c9d6d8', 0.75), '#b9c7c9');
         seatsX.forEach(function (X) { monitor(g, X, Ym + 0.12, 1, nn); });
         seatsX.forEach(function (X) { keyboard(g, X, Y1 - 0.24); });
+        if (name === 'bench B') alexDesk(g);
       });
+    }
+    /* Alex's desk, seat 12: the captain's round shield propped against the screen divider, and his hammer standing on its head */
+    function alexDesk(g) {
+      var c = P(13.56, 2.99, 0.745 + 0.15), r = 0.15;
+      g.ellipse(c[0] + 0.012, c[1] - 0.006, r, r, { fill: '#6e2a24', stroke: INK, lw: 'hair' });
+      [[1, '#b8322a'], [0.78, '#efe8da'], [0.56, '#b8322a'], [0.36, '#2f4f8f']].forEach(function (q) { g.circle(c[0], c[1], r * q[0], { fill: q[1], stroke: q[0] === 1 ? INK : 'none', lw: 'hair' }); });
+      g.path(function (k) { for (var i = 0; i < 10; i++) { var a = Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.14 : r * 0.33; k[i ? 'lineTo' : 'moveTo'](c[0] + rr * Math.cos(a), c[1] + rr * Math.sin(a)); } k.closePath(); }, { fill: '#f4f1e8', stroke: 'none' });
+      g.circle(c[0] - r * 0.35, c[1] + r * 0.4, r * 0.12, { fill: XS.col.alpha('#ffffff', 0.25), stroke: 'none' });
+      box(g, 12.68, 12.92, 3.24, 3.38, 0.745, 0.87, '#8d939c', '#6f7684', '#5d646b', 'hair');
+      cyl(g, 12.8, 3.31, 0.87, 0.02, 0.2, '#7b5236', { top: '#5a3a2e' });
+      var w0 = P(12.8, 3.31, 0.95), w1 = P(12.8, 3.31, 1.03);
+      for (var i = 0; i < 4; i++) { var y = w0[1] + (w1[1] - w0[1]) * i / 3; g.line(w0[0] - 0.022, y, w0[0] + 0.022, y + 0.012, { stroke: XS.col.alpha('#3a2420', 0.7), lw: 'hair' }); }
+      var lp = P(12.8, 3.31, 1.07); g.path(function (k) { k.moveTo(lp[0], lp[1]); k.bezierCurveTo(lp[0] + 0.05, lp[1] + 0.06, lp[0] + 0.07, lp[1] - 0.02, lp[0] + 0.02, lp[1] - 0.04); }, { stroke: '#5a3a2e', lwWorld: 0.008, minLw: 0.6 });
     }
     if (HK) {
     bench('bench A', 3.2, 8.3, 1.9, 3.6, [3.8, 5.5, 7.2]);
