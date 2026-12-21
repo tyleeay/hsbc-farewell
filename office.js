@@ -42,7 +42,7 @@ var TEAM = {
     letter: ['Dear Charles,', 'Thank you for always sharing your knowledge with me, about the bank and about the work. You gave me confidence in what I do, along with so much career advice and support.', 'Let’s keep in touch!'] },
   33: { name: 'Jennifer', role: 'Guangzhou', sex: 'f',
     costume: { skin: '#f3d2b6', hair: '#231c1c', hairStyle: 'long', top: '#7fa5a0', bottom: '#2c2f3d', shoes: '#20222c', build: 1 },
-    letter: ['Dear Jennifer,', 'Thank you for all your support on my work.', 'It was a pleasure working with you!'] },
+    letter: ['Dear Jennifer,', 'Thank you for all your support on my work, and especially for your continuous support on the DAL work. I know it has been a hard time, and I really appreciate you sticking with it.', 'It was a pleasure working with you!'] },
   34: { name: 'Jane', role: 'Guangzhou', sex: 'f',
     costume: { skin: '#f3d6be', hair: '#3a2a22', hairStyle: 'ponytail', top: '#c9a0b5', bottom: '#3a3f4f', shoes: '#20222c', build: 1 },
     letter: ['Dear Jane,', 'We haven’t met in person yet, but I’m so glad I got the chance to work with you on the BFCR project.', 'Working so closely together is what got the automation live. Thank you, and I hope we meet one day!'] },
