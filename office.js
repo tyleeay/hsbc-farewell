@@ -76,7 +76,7 @@ var TEAM = {
     letter: ['Dear Cindy,', 'Thank you for always answering my questions so patiently and for reassuring me whenever I was unsure.', 'You gave me the confidence to keep going, and working with you has been a real pleasure.'] },
   20: { name: 'Dabby', role: '', sex: 'f',
     costume: { skin: '#f1cca8', hair: '#4a3423', hairStyle: 'ponytail', top: '#e2792b', bottom: '#3a4660', shoes: '#f4f1e8', build: 1 },
-    letter: ['Dear Dabby,', 'Thank you for all the fun chats and for always bringing such great energy to the office. Talking with you was always a highlight of my day, and your openness made me feel right at home.', 'Wishing you all the best on your graduate trainee journey!'] },
+    letter: ['Dear Dabby,', 'Thank you for all the fun chats and for always bringing such great energy to the office.', 'Wishing you all the best on your graduate trainee journey!'] },
   21: { name: 'Serena', role: '', sex: 'f',
     costume: { skin: '#f3d2b6', hair: '#2b2320', hairStyle: 'long', top: '#7b5236', bottom: '#2c2f3d', collar: '#efe4c4', shoes: '#20222c', build: 1 },
     letter: ['Dear Serena,', 'Thank you for all the lovely coffee chats! They were some of the best breaks in my week, and I learned a lot from hearing about your journey as a graduate trainee.', 'I hope we keep in touch.'] },
