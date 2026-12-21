@@ -291,6 +291,14 @@ html.xs-viewing,html.xs-viewing body{overflow:hidden;overscroll-behavior:none}
 .xs-list-head,.xs-how{display:none!important}
 #xs-gallery .xs-cards{grid-template-columns:minmax(0,1fr)}
 #xs-gallery .xs-thumb{aspect-ratio:2.35/1}
+/* the nudge: a hand-drawn block arrow pointing into the map, with a line of handwriting */
+#xs-grid{position:relative}
+.xs-nudge{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:4px;margin:-36px 0 -66px;pointer-events:none;z-index:3}
+.xs-nudge p{order:2;margin:0 0 70px;font-family:var(--f-text);font-size:26px;line-height:1.1;color:var(--rust);transform:rotate(-3deg)}
+.xs-nudge p small{display:block;font-size:18px;color:var(--ink2);margin-top:2px}
+.xs-nudge svg{order:1;width:120px;height:auto;flex:none;overflow:visible}
+@media (min-width:1100px){.xs-nudge{position:absolute;left:51%;bottom:calc(100% - 95px);margin:0;justify-content:flex-start}.xs-nudge svg{width:200px}.xs-nudge p{font-size:30px;margin-bottom:120px}.xs-nudge p small{font-size:20px}}
+@media (max-width:640px){.xs-nudge{margin:-30px 0 -34px}.xs-nudge svg{width:96px}.xs-nudge p{font-size:22px;margin-bottom:52px}.xs-nudge p small{font-size:16px}}
 </style>
 
 <main id="xs-gallery">
@@ -307,7 +315,22 @@ html.xs-viewing,html.xs-viewing body{overflow:hidden;overscroll-behavior:none}
       <p>Thank you for welcoming the new kid on the floor. Every one of you taught me something, whether over a desk, a coffee or a cookie, and I am leaving a much better version of the person who first walked through that gate.</p>
       <p class="xs-dear-s">With thanks, David</p>
     </section>
-    <div id="xs-grid"></div>
+    <div id="xs-grid">
+      <div class="xs-nudge" aria-hidden="true">
+        <p>Click the map to step inside!<small>then tap anyone to read their note</small></p>
+        <svg viewBox="-20 -20 200 200">
+          <defs><filter id="xs-wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter></defs>
+          <g filter="url(#xs-wob)" transform="translate(112 52) rotate(45)" stroke="#3a2a20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M24 -40 L24 50 L36 40 L36 -50 Z" fill="#8f3c26"/>
+            <path d="M58 50 L0 108 L12 98 L70 40 Z" fill="#8f3c26"/>
+            <path d="M-24 -40 L24 -40 L36 -50 L-12 -50 Z" fill="#c9644a"/>
+            <path d="M-24 -40 L24 -40 L24 50 L58 50 L0 108 L-58 50 L-24 50 Z" fill="#b8553a"/>
+            <g stroke="#f4e6cf" stroke-width="1.6" fill="none" opacity=".75"><path d="M27 -36 L33 -42"/><path d="M27 -16 L33 -22"/><path d="M27 4 L33 -2"/><path d="M27 24 L33 18"/><path d="M27 44 L33 38"/><path d="M50 60 L58 54"/><path d="M34 76 L42 70"/><path d="M18 92 L26 86"/></g>
+            <path d="M-14 -30 L-14 40" stroke="#f4e6cf" stroke-width="2" opacity=".45" fill="none"/>
+          </g>
+        </svg>
+      </div>
+    </div>
     <p class="xs-foot">Drawn for the team, December 2026. The floor is to scale; the scale bars are in metres.</p>
   </div>
 </main>
